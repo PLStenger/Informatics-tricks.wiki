@@ -3,46 +3,47 @@ Il faut bien sûr l'installer sur sa machine.
 
 Voici le code de mon fichier test.tex:
  
-`%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%`
+```ruby
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
  
-`\documentclass{article}`
+\documentclass{article}
  
-`% Gestion de la langue, des polices, ligatures, etc`
-`\usepackage[utf8x]{inputenc}`
-`\usepackage[english,francais]{babel}`
-`\usepackage[babel]{microtype}`
+% Gestion de la langue, des polices, ligatures, etc
+\usepackage[utf8x]{inputenc}
+\usepackage[english,francais]{babel}
+\usepackage[babel]{microtype}
  
-`% Marges, interlignes, graphiques et colonnes multiples`
-`\usepackage[top=2.5cm,bottom=2.5cm,left=2.5cm,right=3.5cm,twoside]{geometry}`
-`\usepackage{setspace}`
-`\usepackage{multicol}`
-`\setlength\columnsep{10pt}`
-`\usepackage{graphicx}`
-`\onehalfspacing % interligne 1.5`
+% Marges, interlignes, graphiques et colonnes multiples
+\usepackage[top=2.5cm,bottom=2.5cm,left=2.5cm,right=3.5cm,twoside]{geometry}
+\usepackage{setspace}`
+\usepackage{multicol}
+\setlength\columnsep{10pt}
+\usepackage{graphicx}
+\onehalfspacing % interligne 1.5
  
-`\begin{document}`
+\begin{document}
  
-`Exemple minimal \LaTeX\ `
+Exemple minimal \LaTeX\ 
  
-`\section{Introduction}`
+\section{Introduction}
  
-`\begin{itemize}`
-`\item Un item`
-`\item Un second item`
-`\end{itemize}`
+\begin{itemize}
+\item Un item
+\item Un second item
+\end{itemize}
  
-`\section{Test des images}`
+\section{Test des images}
  
-`Une belle image `
+Une belle image 
  
-`\begin{center}`
-`\includegraphics[scale=0.25]{DSC_0001.jpg} `
-`\end{center}`
+\begin{center}
+\includegraphics[scale=0.25]{DSC_0001.jpg} 
+\end{center}
 
-`\end{document}
+\end{document}
  
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%`
- 
+ ```
 
 Je peux le compiler avec n'importe quel distributeur Tex:
  
