@@ -76,7 +76,7 @@ Et voilà, vous n'avez plus qu'à appliquer les polices et tailles de votre choi
 
 Il existe d'autres techniques, qui donnent de meilleurs résultats, notamment avec Tex4ht qui permet d'obtenir ce genre de résultat final avec Word:
  
-![](http://hpics.li/cf0eb3f)
+![](http://image.noelshack.com/fichiers/2017/03/1484866696-4.png)
 
  Malheureusement il y encore quelques lignes de codes qui me bloquent, donc en attendant d'avoir le must, Pandoc est déjà très utile !
 
