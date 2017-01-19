@@ -69,7 +69,7 @@ Vous allez pouvoir l'ouvrir avec LibreOffice Writer:
  
 Pour ensuite pouvoir l'enregistrer en format Microsoft Word 2007-2013 XML (.docx) (aller dans "enregistrer sous) et paf ! Vous pourrez l'ouvrir avec OpenOffice ou Word.
  
-![](<a target="_blank" href="http://www.hostingpics.net" title="Hebergeur d'image"><img src="http://img11.hostingpics.net/pics/641874953.png" border="0" alt="Hebergeur d'image" /></a>)
+![](<a href="http://www.hostingpics.net/viewer.php?id=641874953.png"><img src="http://img11.hostingpics.net/thumbs/mini_641874953.png" alt="Heberger image" /></a>)
 
 Et voilà, vous n'avez plus qu'à appliquer les polices et tailles de votre choix !
 
