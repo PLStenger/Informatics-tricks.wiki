@@ -39,14 +39,14 @@ Voici le code de mon fichier test.tex:
 `\includegraphics[scale=0.25]{DSC_0001.jpg} `
 `\end{center}`
 
-`\end{document}`
+`\end{document}
  
-`%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%`
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%`
  
 
 Je peux le compiler avec n'importe quel distributeur Tex:
  
- ![](http://hpics.li/cd8e053)
+![](http://image.noelshack.com/fichiers/2017/03/1484866746-1.png)
  
 Je vais ensuite ouvrir mon invite de commande (cmd dans "recherche" sous Windows).
 Il faut se placer dans son répertoire de travail. Vous allez avoir besoin pour cela d'écrire "cd" suivi de votre chemin d'accès de vos fichiers. cd est du code bash qui signifie "Change directory".
@@ -65,11 +65,11 @@ Appuyer sur Entrée et dans votre répertoire d'origine, de nouveaux fichiers so
  
 Vous allez pouvoir l'ouvrir avec LibreOffice Writer:
  
-![](http://hpics.li/6575de4)
+![](http://image.noelshack.com/fichiers/2017/03/1484866746-2.png)
  
 Pour ensuite pouvoir l'enregistrer en format Microsoft Word 2007-2013 XML (.docx) (aller dans "enregistrer sous) et paf ! Vous pourrez l'ouvrir avec OpenOffice ou Word.
  
-![](<a href="http://www.hostingpics.net/viewer.php?id=641874953.png"><img src="http://img11.hostingpics.net/thumbs/mini_641874953.png" alt="Heberger image" /></a>)
+![](http://image.noelshack.com/fichiers/2017/03/1484866746-3.png)
 
 Et voilà, vous n'avez plus qu'à appliquer les polices et tailles de votre choix !
 
